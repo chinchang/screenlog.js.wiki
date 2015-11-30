@@ -1,3 +1,6 @@
+###v0.1.2 (Dec 1st 2015)
+- Code refactor for more dryness [#8](https://github.com/chinchang/screenlog.js/pull/8) [#9](https://github.com/chinchang/screenlog.js/pull/9)
+
 ###v0.1.1 (Nov 25th 2015)
 - Add bower support
 
