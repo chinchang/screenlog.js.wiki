@@ -1,3 +1,8 @@
+###v0.1.3 (Dec 7th 2015)
+- Add `destroy` method to public API.
+- Overridden functions call original functions too. [#10](https://github.com/chinchang/screenlog.js/pull/10)
+- Minor code refactoring [#12](https://github.com/chinchang/screenlog.js/pull/12)
+
 ###v0.1.2 (Dec 1st 2015)
 - Code refactor for more dryness [#8](https://github.com/chinchang/screenlog.js/pull/8) [#9](https://github.com/chinchang/screenlog.js/pull/9)
 
