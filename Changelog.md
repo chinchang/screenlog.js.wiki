@@ -1,3 +1,6 @@
+###v0.2.0 (Jul 10th 2016)
+- Add support for `console.warn`, `console.info` and `console.error` methods too. [#17](https://github.com/chinchang/screenlog.js/pull/17)
+
 ###v0.1.3 (Dec 7th 2015)
 - Add `destroy` method to public API.
 - Overridden functions call original functions too. [#10](https://github.com/chinchang/screenlog.js/pull/10)
