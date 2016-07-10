@@ -1,3 +1,9 @@
+###v0.2.2 (Jul 11th 2016)
+- Add a high `z-index` to the log panel to make it show over other elements. #23
+
+###v0.2.1 (Jul 11th 2016)
+- Major bug fix in screenlog.info code.
+
 ###v0.2.0 (Jul 10th 2016)
 - Add support for `console.warn`, `console.info` and `console.error` methods too. [#17](https://github.com/chinchang/screenlog.js/pull/17)
 
